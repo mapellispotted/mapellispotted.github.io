@@ -5,7 +5,7 @@ description: ""
 author: redazione
 categories: [Società]
 tags: [Salute]
-image: assets/images/2026/11/vegan.png
+image: assets/images/2026/11/veggy.png
 ---
 ## Dieta vegetariana 
 
