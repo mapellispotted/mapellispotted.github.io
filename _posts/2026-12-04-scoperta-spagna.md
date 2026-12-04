@@ -5,7 +5,7 @@ description: ""
 author: chiara
 categories: [Cultura]
 tags: [Viaggi]
-image: assets/images/2026/10/spagna.png
+image: assets/images/2026/12/spagna.png
 ---
 
 

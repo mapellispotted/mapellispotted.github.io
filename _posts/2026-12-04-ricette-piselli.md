@@ -5,7 +5,7 @@ description: ""
 author: redazione
 categories: [Società]
 tags: [Cucina]
-image: assets/images/2026/11/piselli.png
+image: assets/images/2026/12/piselli.png
 ---
 I piselli sono legumi, proprio come ceci, lenticchie e fagioli, anche se in cucina vengono spesso considerati una verdura.
 

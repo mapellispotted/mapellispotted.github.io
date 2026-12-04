@@ -5,7 +5,7 @@ description: ""
 author: giulia
 categories: [Cultura]
 tags: [Film]
-image: assets/images/2026/11/imitation.png
+image: assets/images/2026/12/imitation.png
 ---
 Al giorno d’oggi, i computer sono considerati oggetti d’uso comune. Che sia a scuola, in ufficio o semplicemente nelle nostre camere i computer sono sempre lì, pronti ad agevolarci in molte occasioni.
 
