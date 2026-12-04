@@ -14,6 +14,8 @@ Sono un alimento molto nutriente, perché contengono molte proteine vegetali, ut
 Dovremmo assumere i piselli e integrarli nella nostra dieta perché sono un alimento completo e nutriente, contribuiscono alla salute dell’intestino, forniscono energia e aiutano a variare le fonti di proteine nella dieta.
 Scriviamo per questo delle ricette con tema principale i piselli.
 
+---
+
 ### Pasta con crema di piselli
 
 **Ingredienti (per 2 persone):**
@@ -33,6 +35,8 @@ Scriviamo per questo delle ricette con tema principale i piselli.
 - Aggiungere il prosciutto cotto tagliato a striscioline e il Parmigiano grattugiato, poi mantecare bene, a fuoco spento, fino a ottenere una consistenza cremosa.
 - Completare con una macinata di pepe e servire.
 
+---
+
 ### Piadine di piselli
 
 **Ingredienti (per 5 piadine):**
@@ -50,6 +54,8 @@ Scriviamo per questo delle ricette con tema principale i piselli.
 - Si otterrà un panetto morbido da dividere in 5 palline e lasciare riposare 15 minuti.
 - Stendere le palline sottili ( 2-3 mm) usando con poca farina come aiuto.
 - Scaldare una padella e cuocere le piadine qualche minuto per lato (man mano che sono pronte impilale e coprile con un canovaccio).
+
+---
 
 ### Polpette con piselli
 
@@ -75,6 +81,8 @@ Scriviamo per questo delle ricette con tema principale i piselli.
 - Infarinare le polpette e cuocerle in padella con un filo d’olio aggiungendo il vino bianco.
 - Far cuocere insieme piselli e polpette per gli ultimi due minuti e poi servire.
 
+---
+
 ### Focaccine di piselli (x6)
 
 **Ingredienti:**
@@ -94,6 +102,8 @@ Scriviamo per questo delle ricette con tema principale i piselli.
 - Appiattirle a dischi da 10 cm e fare i buchetti con le dita;
 - Cuocere in padella unta con un filo d'olio, coperchio, 5 minuti per lato a fuoco basso.
 
+---
+
 ### Ragù di piselli (3/ 4 persone)
 
 **Ingredienti:**
@@ -109,6 +119,8 @@ Scriviamo per questo delle ricette con tema principale i piselli.
 - Una volta cotti, frullare il tutto con scorza di limone, succo di limone, semi di canapa decorticati
 - Congelare il composto e utilizzarlo come condimento a piacimento
 
+---
+
 ### Piselli e risoni (per 1 persona)
 
 **Ingredienti:**
@@ -123,6 +135,8 @@ Scriviamo per questo delle ricette con tema principale i piselli.
 - Versare i risoni direttamente nella crema, aggiungere acqua calda se serve e lasciare cuocere mescolando.
 - Completare con un filo di olio evo.
 
+---
+
 ### Pasta e piselli
 
 **Ingredienti:**
@@ -135,6 +149,7 @@ Scriviamo per questo delle ricette con tema principale i piselli.
 - Tagliare piccoli pezzetti del panetto e metterli nella pentola per la cottura.
 - Cuocere per 2- 3 minuti finché non salgono in cima.
 
+---
 
 ### Polpette di verdure
 
@@ -154,6 +169,8 @@ Scriviamo per questo delle ricette con tema principale i piselli.
 - Passare tutte le polpettine prima nell'uovo e poi nel pangrattato.
 - Cuocere in padella con poco olio.
 
+---
+
 ### Fagioli e piselli al limone
 
 **Ingredienti:**
@@ -170,6 +187,8 @@ Scriviamo per questo delle ricette con tema principale i piselli.
 - Lasciare cuocere, mescolare, e lasciare riposare a fuoco lento con coperchio.
 - Aggiungere un’altro po’ di burro e servire.
 - In aggiunta si possono mettere olio o più formaggio.
+
+---
 
 ### Pasta con patate e piselli
 
